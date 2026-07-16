@@ -93,31 +93,6 @@ ORDER BY proficiency DESC;
 
 ---
 
-## 💼 Portfolio projects
-
-> Real business problems. Real data. Real outcomes.
-
-### 🇨🇦 [Canadian Labour Market Analysis](https://github.com/sidioumar/canadian-labour-market-analysis)
-> Employment trends by province and industry · Statistics Canada open data · Interactive Streamlit dashboard
-
-`Python` `Pandas` `Streamlit` `Matplotlib` `Seaborn`
-
----
-
-### 🔍 [SQL Optimization Showcase](https://github.com/sidioumar/sql-optimization-showcase)
-> Before/after query rewrites on banking datasets · Indexing · CTEs · Window functions · Measured performance gains
-
-`PostgreSQL` `T-SQL` `Query Optimization` `Indexing`
-
----
-
-### 📊 [Automated KPI Dashboard](https://github.com/sidioumar/automated-kpi-dashboard)
-> Full Python ETL pipeline → SQLite → Live dashboard · Reduced 3-day process to 4 hours · Auto data quality reports
-
-`Python ETL` `SQLite` `Streamlit` `Plotly` `Pandas`
-
----
-
 ### 🏦 [Banking Data Governance Framework](https://github.com/sidioumar/banking-data-governance)
 > FINTRAC-inspired transaction validation · Anomaly detection · Automated HTML compliance reports
 
