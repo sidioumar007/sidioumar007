@@ -93,28 +93,6 @@ ORDER BY proficiency DESC;
 
 ---
 
-### 🏦 [Banking Data Governance Framework](https://github.com/sidioumar/banking-data-governance)
-> FINTRAC-inspired transaction validation · Anomaly detection · Automated HTML compliance reports
-
-`Python` `Data Governance` `FINTRAC` `Faker` `HTML Reports`
-
----
-
-
-## 📈 GitHub stats
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sidioumar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=2563EB&icon_color=06B6D4&text_color=FFFFFF&bg_color=0A1628"/>
-  &nbsp;
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sidioumar&layout=compact&theme=tokyonight&hide_border=true&title_color=2563EB&text_color=FFFFFF&bg_color=0A1628"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=sidioumar&theme=tokyonight&hide_border=true&ring=2563EB&fire=06B6D4&currStreakLabel=2563EB&background=0A1628"/>
-</div>
-
----
-
 ## 🤝 Let's connect
 
 ```bash
