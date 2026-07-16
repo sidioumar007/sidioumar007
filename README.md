@@ -125,12 +125,6 @@ ORDER BY proficiency DESC;
 
 ---
 
-### 📡 [Telecom Churn Prediction](https://github.com/sidioumar/telecom-churn-prediction)
-> End-to-end ML project · EDA → Feature Engineering → Random Forest → SHAP explanations → Live Streamlit app
-
-`Scikit-learn` `SHAP` `Streamlit` `Pandas` `Machine Learning`
-
----
 
 ## 📈 GitHub stats
 
